@@ -4,6 +4,8 @@ WeVma OS is a 64-bit desktop operating system with its own kernel, wired network
 
 **Website and downloads: [wevma.com](https://wevma.com/)**
 
+![The WeVma OS desktop with Terminal, Solitaire and Calculator open](images/desktop.png)
+
 This repository holds help pages only. The WeVma OS source code is not published here.
 
 ## Get WeVma OS
@@ -22,6 +24,16 @@ This repository holds help pages only. The WeVma OS source code is not published
 - [Recovery and undoing an update](docs/recovery.md)
 - [Web, YouTube and video](docs/web-and-video.md)
 - [Terminal commands](docs/commands.md)
+
+## Screenshots
+
+Taken in WeVma OS 2.6.0. Click a picture to see it full size.
+
+| | |
+|---|---|
+| ![File Explorer, and Media Player playing a tune](images/files-and-music.png)<br>File Explorer and Media Player | ![Paint with a drawing of a house on green hills](images/paint.png)<br>Paint |
+| ![Solitaire, Minesweeper and Snake](images/games.png)<br>Solitaire, Minesweeper and Snake | ![Terminal showing a folder, the drives and a Python script](images/terminal.png)<br>Terminal |
+| ![Control Panel with backgrounds and glass colors](images/control-panel.png)<br>Backgrounds and glass colors | ![The first page of setup](images/setup.png)<br>Setup |
 
 ## Before you install
 
