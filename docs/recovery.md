@@ -2,6 +2,8 @@
 
 Recovery is a separate copy of WeVma OS that can repair the system. You need version 2.5.0 or newer.
 
+![Recovery with its list of choices](../images/recovery.png)
+
 ## Open it
 - It opens by itself after two failed starts in a row.
 - Hold **Shift** while the PC starts, or **Esc** on a PC with UEFI.

@@ -2,6 +2,8 @@
 
 Get the setup disc from [wevma.com/download.html](https://wevma.com/download.html). The same page has the steps for a virtual machine, which is the safest way to try WeVma OS.
 
+![The first page of setup, with Install now and Try it without installing](../images/setup.png)
+
 ## On a real PC
 
 1. Write the `.iso` file to a USB stick or DVD with a disc image writer. This erases the stick.
