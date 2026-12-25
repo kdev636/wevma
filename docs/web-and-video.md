@@ -1,12 +1,15 @@
 # Web, YouTube and video
 
 ## Web Browser
-It suits news, reference and other reading sites. YouTube, Facebook and most web apps do not work in it. Big news sites may need more than 512 MB of memory.
+It suits news, reference and other reading sites. From version 2.7.0 it also opens GitHub and YouTube, without signing in. See [Updates](https://wevma.com/updates.html) for the version that is out now.
+
+- **YouTube:** you can search, watch videos with sound and read comments. It needs at least 1 GB of memory and opens slowly. Press **f** for full screen and **Esc** to leave it. Some videos may not play.
+- **Does not work:** Netflix, Facebook and most web apps.
 
 A harmful page could take over the system, so do not use it for banking or important passwords.
 
-## YouTube with Full Web
-**Full Web comes with version 2.6.0.** See [Updates](https://wevma.com/updates.html) for the version that is out now.
+## Other big sites with Full Web
+Full Web comes with version 2.6.0.
 
 Full Web shows a real Firefox that runs on a Linux PC in your home, with picture and sound. That PC must stay on.
 
