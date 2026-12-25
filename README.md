@@ -27,10 +27,11 @@ This repository holds help pages only. The WeVma OS source code is not published
 
 ## Screenshots
 
-Taken in WeVma OS 2.6.0. Click a picture to see it full size.
+Taken in WeVma OS 2.6.0 and 2.6.1. Click a picture to see it full size.
 
 | | |
 |---|---|
+| ![The Start menu, open](images/start-menu.png)<br>Start menu | ![The Web Browser showing WeVma.com](images/browser.png)<br>Web Browser |
 | ![File Explorer, and Media Player playing a tune](images/files-and-music.png)<br>File Explorer and Media Player | ![Paint with a drawing of a house on green hills](images/paint.png)<br>Paint |
 | ![Solitaire, Minesweeper and Snake](images/games.png)<br>Solitaire, Minesweeper and Snake | ![Terminal showing a folder, the drives and a Python script](images/terminal.png)<br>Terminal |
 | ![Control Panel with backgrounds and glass colors](images/control-panel.png)<br>Backgrounds and glass colors | ![The first page of setup](images/setup.png)<br>Setup |
