@@ -20,7 +20,18 @@ Setup works without a mouse: arrows or Tab to move, Space to tick, Enter to cont
 
 Tick **Use GPT partitions** on the disk page if you want GPT. It is ticked already when the PC started in UEFI mode. It applies only to a clean install.
 
+## Memory and big disks
+
+From version 2.9.0:
+
+- WeVma OS uses all the memory in the PC. Older versions used about 3 GB at most.
+- A drive can be up to 2 TB. On a bigger disk, a clean install makes more than one drive.
+- If an older version left part of the disk unused, open **Disk Properties** from the Start menu and click **Make a drive...**. Your files stay where they are.
+
 ## Limits
+
+- One file can be up to 4 GB.
+- WeVma OS cannot be installed on a disk with 4 KB sectors. Such disks work for files.
 
 - WeVma OS cannot be installed on a USB drive. USB drives work for files.
 - A PC can start from an NVMe disk only if its BIOS supports that.

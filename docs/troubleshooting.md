@@ -9,6 +9,9 @@
 ## Setup does not find the disk
 Setup supports SATA (also in RAID mode), NVMe and IDE disks. The disk page names controllers that have no driver yet. Include that name if you open an issue.
 
+## Part of the disk or memory is missing
+Versions before 2.9.0 used about 3 GB of memory at most, and only part of a big disk. Upgrade, then see [Memory and big disks](install.md#memory-and-big-disks).
+
 ## The keyboard or mouse does not work
 - Try another USB port.
 - Restart from the setup disc and pick the menu line for keyboard or mouse problems. The menu shows for 3 seconds.
