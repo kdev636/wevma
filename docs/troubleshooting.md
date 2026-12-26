@@ -19,7 +19,7 @@ Versions before 2.9.0 used about 3 GB of memory at most, and only part of a big 
 
 ## No network
 - Connect the cable to a LAN port on your **router**. WeVma OS cannot do the PPPoE login that some internet boxes, including some NBN connections, need.
-- Open **Control Panel > Network**. It names the network adapter and says what it is waiting for.
+- Open **Settings > Network**. It names the network adapter and says what it is waiting for.
 - In Terminal, type `ipconfig /renew` to ask for a new address.
 - Realtek (8139, 8101, 8168, 8169) and most Intel adapters have drivers. Broadcom, Atheros and 2.5 Gbit adapters do not yet.
 

@@ -8,7 +8,7 @@ Recovery is a separate copy of WeVma OS that can repair the system. You need ver
 - It opens by itself after two failed starts in a row.
 - Hold **Shift** while the PC starts, or **Esc** on a PC with UEFI.
 - Or start from the setup disc and pick **Repair a computer that does not start**.
-- Or open **Control Panel > System > Recovery**.
+- Or open **Settings > System > Recovery**.
 
 ## What it can do
 - **Repair** puts back the system files. Accounts and files stay. It needs no network.

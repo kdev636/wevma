@@ -1,7 +1,7 @@
 # Web, YouTube and video
 
 ## Web Browser
-It suits news, reference and other reading sites. From version 2.7.0 it also opens GitHub and YouTube, without signing in. Version 2.8.0 adds Reddit, Microsoft and Amazon, and shows the fonts and icons that sites bring along. Version 2.9.0 adds TikTok, emoji, and Chinese, Japanese, Korean, Thai and other scripts. See [Updates](https://wevma.com/updates.html) for the version that is out now.
+It suits news, reference and other reading sites. From version 2.7.0 it also opens GitHub and YouTube, without signing in. Version 2.8.0 adds Reddit, Microsoft and Amazon, and shows the fonts and icons that sites bring along. Version 2.9.0 adds TikTok, emoji, and Chinese, Japanese, Korean, Thai and other scripts. Version 3.0.0 lays out more pages correctly. See [Updates](https://wevma.com/updates.html) for the version that is out now.
 
 - **YouTube:** you can search, watch videos with sound and read comments. It needs at least 1 GB of memory and opens slowly. Press **f** for full screen and **Esc** to leave it. Some videos may not play.
 - **TikTok:** the Explore page and its videos open, without signing in. The list of videos on a person's page stays empty. It needs at least 2 GB of memory.
